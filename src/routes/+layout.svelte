@@ -13,8 +13,8 @@
 
 <svelte:head><link rel="icon" href={favicon} /></svelte:head>
 
-<div class="min-h-screen bg-sky-200">
-  <header class="sticky top-0 z-50 border-b bg-white/80 backdrop-blur">
+<div class="min-h-screen bg-white text-white">
+  <header class="sticky top-0 z-50 border-b bg-black  backdrop-blur">
     <nav class="mx-auto flex max-w-6xl items-center justify-between px-4 py-3">
       <!-- Logo -->
       <a href="/" class="flex items-center gap-2 font-semibold text-slate-900">
@@ -24,9 +24,9 @@
 
       <!-- Desktop links -->
       <div class="hidden items-center gap-8 md:flex">
-        <a href="#home" class="text-slate-700 hover:text-slate-900">Home</a>
-        <a href="#about" class="text-slate-700 hover:text-slate-900">About</a>
-        <a href="#contact" class="text-slate-700 hover:text-slate-900">Contact</a>
+        <a href="#home" class="text-white hover:text-slate-900">Home</a>
+        <a href="#about" class="text-white hover:text-slate-900">About</a>
+        <a href="#contact" class="text-white hover:text-slate-900">Contact</a>
       </div>
 
       <!-- Mobile button -->
